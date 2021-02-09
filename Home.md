@@ -6,6 +6,8 @@ Les utilisateurs pourront déposer leurs photos en choisissant un lieu d'intér�
 
 Les photographes pourront ainsi partager leurs images mais aussi savoir ou a été prise les photos de certains animaux pour pouvoir eux-mêmes aller prendre des photos de ces animaux.
 
+# Client
+
 
 
 
