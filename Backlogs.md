@@ -11,6 +11,22 @@ Ces personne sont des utilisateur qui ne sont pas inscrit sur notre site web, ma
 
 # USER STORIES :
 
+### **_-US01: Intégrer une image_**
+
+<details>
+<summary> Détail </summary>
+
+_Prérequis :_ <br>
+
+-
+-
+-
+
+_Critère d'acceptation :_ <br>
+
+</details>
+---
+
 ### **_-US02: Inscription_**
 
 En tant que contributeur, je souhaite avoir accès à un formulaire afin de pouvoir créer mon compte et d’avoir accès aux différentes fonctionnalités de l’application mobile.
@@ -24,17 +40,26 @@ _Prérequis :_ <br>
 - 
 - 
  
+_Critère d'acceptation :_ <br>
+
+</details>
+---
+
+### **_-US03: Connexion_**
+
+En tant qu’utilisateur, je souhaite pouvoir me connecter à mon compte sur le site, afin d'avoir accès à toutes les fonctionnalités de celle-ci.
+
+<details>
+<summary> Détail </summary>
+
+_Prérequis :_ <br>
+
+-
+-
+-
 
 _Critère d'acceptation :_ <br>
-L’inscription devrait se faire à partir d’un bouton présent sur l'application, il doit rediriger les utilisateurs à une page d’inscription présentant un formulaire où ils pourront rentrer les informations suivantes à leur sujet.
-nom, prénom, adresse mail, téléphone, mot de passe ainsi qu’une confirmation du mot de passe pour être sûr de ne pas s’être trompé précédemment.
-L’adresse mail et le numéro de téléphone sont unique donc si l'un d'eux est déjà présent dans la base de données, l'inscription sera refusée. 
-Si le formulaire n’est pas rempli, le bouton d’envoi est cliquable, mais un message d’erreur « saisie incorrecte » apparaitra au-dessus du bouton. 
-En cas de problème au niveau de la complétion du formulaire, l'application affichera un message d’erreur « saisie incorrecte ».
-
-
 
 
 </details>
-
 ---
