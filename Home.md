@@ -2,7 +2,7 @@
 
 ## Besoin
 
-Le besoin de notre client est de pouvoir partager des photos d'animaux autrement que sur des réseaux sociaux non spécialisé. Partager les endroits où les photos sont prises avec d'autres amateurs de photos animalières. Sur les réseaux non spécialisé, il est difficile de trouver et partager avec d'autres photographes animaliers proches.  
+Le besoin de notre client est de pouvoir partager des photos d'animaux autrement que sur des réseaux sociaux non spécialisé. Partager les endroits où les photos sont prises avec d'autres amateurs de photos animalières. Sur les réseaux non spécialisé, il est difficile de trouver et partager avec d'autres photographes animaliers proches car ils sont noyés dans la masse de contenues.  
 
 ## PROJET
 
