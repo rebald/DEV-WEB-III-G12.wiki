@@ -4,7 +4,7 @@
 
 Besoin de partager des photos d'animaux autrement que sur des réseaux sociaux non spécialisé. 
 
-##PROJET
+## PROJET
 
 Notre projet consiste en un site web où les photographes animaliers amateurs peuvent partager leurs meilleurs photos avec les autres passionnés animaliers.
 
