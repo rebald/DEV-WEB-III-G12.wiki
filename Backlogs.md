@@ -1,9 +1,9 @@
 # Utilisateur : 
 
-### Admin <br><br>
-### Client <br><br>
-### Contributeur <br><br>
-### Visiteur <br><br>
+### Admin: les concepteurs du site web, ainsi que le membres de l'équipe de monitoring<br>
+### Client<br>
+### Contributeur<br>
+### Visiteur<br>
 
 # USER STORIES :
 
