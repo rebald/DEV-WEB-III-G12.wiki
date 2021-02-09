@@ -27,6 +27,8 @@ _Critère d'acceptation :_ <br>
 
  - La page doit être facile à déchiffrer au premier regard (pas trop de texte, bouton de différentes couleurs).
  - Titre, logo, message de bienvenue, bouton de connexion/inscription et ajout d’une image, menu de navigation (accueil, profil, à propos).
+
+![accueil](https://raw.githubusercontent.com/rebald/DEV-WEB-III-G12/main/accueil%20web3.png)
 </details>
 
 ---
