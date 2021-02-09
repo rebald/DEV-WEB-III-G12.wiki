@@ -1,7 +1,6 @@
 # Utilisateur : 
 
 # USER STORIES :
----
 
 ### **_-US01 Bis : inscription **
 
