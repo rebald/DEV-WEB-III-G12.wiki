@@ -3,7 +3,7 @@
 ### Admin :
 Ces personnes sont les concepteurs du site web, ainsi que l'équipe de monitoring.<br>  
 ### Client : 
-Cette personne est notre client, un fan de photo d'animaux.<br>
+Cette personne est notre client, un fan de photos d'animaux.<br>
 ### Contributeur :
 Ces personnes sont des utilisateurs qui sont inscrits sur notre site web et qui peuvent interagir avec celui-ci.<br>
 ### Visiteur :
@@ -17,7 +17,7 @@ En tant qu’utilisateur, je souhaite avoir accès à une page d’accueil afin 
 <details>
 <summary> Détail </summary>
 
-Cette page contiendra une page d’accueil et permettra aux contributeurs, ainsi qu’aux visiteurs d’accéder différents modules du site.
+Cette page contiendra une page d’accueil et permettra aux contributeurs, ainsi qu’aux visiteurs d’accéder aux différents modules du site.
 
 _Prérequis :_ <br>
 
@@ -26,12 +26,13 @@ _Prérequis :_ <br>
 _Critère d'acceptation :_ <br>
 
  - La page doit être clair et compréhensible facilement.
- - L'utilisateur doit pouvoir voire le nom du site.
+ - L'utilisateur doit pouvoir voire le nom et le logo du site.
  - L'utilisateur doit pouvoir cliquer sur un bouton le menant à la page de connexion/inscription
  - L'utilisateur doit pouvoir cliquer sur un bouton le menant à la page à propo
  - L'utilisateur doit pouvoir cliquer sur un bouton le menant à la page de contact
  - L'utilisateur doit pouvoir cliquer sur un bouton le menant à la page de son profil
- -(les différentes page viendront plus tard)
+ - (les différentes page viendront plus tard)
+ - La carte sera introduit plus tard (dans une autre user stories)
 
 ![accueil](https://raw.githubusercontent.com/rebald/DEV-WEB-III-G12/main/accueil%20web3.png)
 </details>
@@ -45,7 +46,7 @@ En tant que contributeur, je souhaite pouvoir poster une image sur le site web a
 <details>
 <summary> Détail </summary>
 
-Cette page contiendra un formulaire permettant de télécharger une image sur le site, lui mettre une description, une localisation et des tags pour les animaux présents dans la photos.
+Cette page contiendra un formulaire permettant de télécharger une image sur le site grâce à un input file, lui mettre une description avec un input texte, une date avec un input date, une localisation avec deux inputs textes et des tags pour les animaux présents dans la photos.
 
 _Prérequis :_ <br>
 
@@ -55,7 +56,14 @@ _Prérequis :_ <br>
  
 _Critère d'acceptation :_ <br>
 
- - 
+ - Le contributeur doit pouvoir déposer sur le site une image
+ - Le contributeur doit pouvoir mettre une description à l'image
+ - Le contributeur doit pouvoir mettre une date à l'image
+ - Le contributeur doit pouvoir mettre des tags à l'image
+ - Le contributeur doit pouvoir mettre une localisation (latitude, longitude)à l'image
+
+
+
 
 </details>
 
