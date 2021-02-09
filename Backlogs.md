@@ -28,7 +28,9 @@ _Critère d'acceptation :_ <br>
  - La page doit être facile à déchiffrer au premier regard (pas trop de texte, bouton de différentes couleurs).
  - Titre, logo, message de bienvenue, bouton de connexion/inscription et ajout d’une image, menu de navigation (accueil, profil, à propos).
 </details>
+
 ---
+
 ### **_-US02: Intégrer une image_**
 
 En tant que contributeur, je souhaite pouvoir poster une image sur le site web afin de pouvoir partager mon image avec d’autres utilisateurs.
@@ -49,7 +51,9 @@ _Critère d'acceptation :_ <br>
  - 
 
 </details>
+
 ---
+
 ### **_-US03: Filtre_**
 
 En tant qu’utilisateur, je souhaite pouvoir sélectionner des images en fonction de critères spécifiques. 
@@ -67,7 +71,9 @@ _Prérequis :_ <br>
 _Critère d'acceptation :_ <br>
 
 </details>
+
 ---
+
 ### **_-US04: Inscription_**
 
 En tant que contributeur, je souhaite avoir accès à un formulaire afin de pouvoir créer mon compte et d’avoir accès aux différentes fonctionnalités du site web.
@@ -87,7 +93,9 @@ _Prérequis :_ <br>
 _Critère d'acceptation :_ <br>
 
 </details>
+
 ---
+
 ### **_-US05.1: Connexion_**
 
 En tant que contributeur je souhaite pouvoir me connecter à mon compte sur le site, afin d'avoir accès à toutes les fonctionnalités de celle-ci.
@@ -104,7 +112,9 @@ _Prérequis :_ <br>
 _Critère d'acceptation :_ <br>
 
 </details>
+
 ---
+
 ### **_-US05.2: Déconnexion**
 
 En tant que contributeur je souhaite pouvoir me déconnecter afin d’arrêter la connexion avec le site.
@@ -123,7 +133,9 @@ _Prérequis :_ <br>
 _Critère d'acceptation :_ <br>
 
 </details>
+
 ---
+
 ### **_-US06 : Carte interactive (Géolocalisation)_**
 
 En tant qu’utilisateur je souhaite pouvoir chercher des photos en fonction de leurs localisations et accéder aux photos ayant été prises proche de chez moi afin d’être au courant des espèces présentes dans les environs.
@@ -140,7 +152,9 @@ _Prérequis :_ <br>
 _Critère d'acceptation :_ <br>
 
 </details>
+
 ---
+
 ### **_-US07 : Like _**
 
 En tant que contributeur je souhaite pouvoir aimer les photos que j’apprécie, afin de récompenser son auteur.
@@ -157,7 +171,9 @@ _Prérequis :_ <br>
 _Critère d'acceptation :_ <br>
 
 </details>
+
 ---
+
 ### **_-US08 : commentaire_**
 
 En tant que contributeur, je souhaite pouvoir réagir à une image postés par une autre membre afin de lui montrer mon ressenti vis à vis de son travail.  
@@ -174,10 +190,8 @@ _Prérequis :_ <br>
 _Critère d'acceptation :_ <br>
 
 </details>
+
 ---
-
-
-
 
 US00??? : téléchargement image (aspect securité)
  empêcher un client de télécharger des images ne lui appartenant pas. 
