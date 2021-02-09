@@ -1,19 +1,19 @@
 # Utilisateur : 
 
 ### Admin :<br> 
-Cet utilisateur est lié aux concepteur du site web, ainsi qu'à l'équipe de monitoring  
+Ces personnes sont les concepteur du site web, ainsi que l'équipe de monitoring  
 ### Client :<br> 
-Cet utilisateur est notre client, un fan de photo d'animaux 
+Cette personne  est notre client, un fan de photo d'animaux 
 ### Contributeur :<br> 
-
+Ces personnes sont des utilisateurs qui sont inscrit sur notre site web et qui peuvent interagir avec celui-ci
 ### Visiteur :<br>
-
+Ces personne sont des utilisateur qui ne sont pas inscrit sur notre site web, mais qui peuvent accéder au site en lecture. 
 
 # USER STORIES :
 
-### **_-US01: Inscription_**
+### **_-US02: Inscription_**
 
-En tant qu’utilisateur, je souhaite avoir accès à un formulaire afin de pouvoir créer mon compte et d’avoir accès aux différentes fonctionnalités de l’application mobile.
+En tant que contributeur, je souhaite avoir accès à un formulaire afin de pouvoir créer mon compte et d’avoir accès aux différentes fonctionnalités de l’application mobile.
 
 <details>
 <summary> Détail </summary>
