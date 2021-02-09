@@ -1,6 +1,6 @@
 # Utilisateur : 
 
-### Admin: les concepteurs du site web, ainsi que le membres de l'équipe de monitoring<br>
+### Admin<br>
 ### Client<br>
 ### Contributeur<br>
 ### Visiteur<br>
