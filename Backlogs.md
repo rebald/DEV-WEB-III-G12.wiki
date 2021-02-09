@@ -2,7 +2,7 @@
 
 # USER STORIES :
 
-### **_-US01 Bis : inscription_ **
+### ** _-US01 : inscription_ **
 
 En tant qu’utilisateur, je souhaite avoir accès à un formulaire afin de pouvoir créer mon compte et d’avoir accès aux différentes fonctionnalités de l’application mobile.
 
