@@ -25,8 +25,13 @@ _Prérequis :_ <br>
  
 _Critère d'acceptation :_ <br>
 
- - La page doit être facile à déchiffrer au premier regard (pas trop de texte, bouton de différentes couleurs).
- - Titre, logo, message de bienvenue, bouton de connexion/inscription et ajout d’une image, menu de navigation (accueil, profil, à propos).
+ - La page doit être clair et compréhensible facilement.
+ - L'utilisateur doit pouvoir voire le nom du site.
+ - L'utilisateur doit pouvoir cliquer sur un bouton le menant à la page de connexion/inscription
+ - L'utilisateur doit pouvoir cliquer sur un bouton le menant à la page à propo
+ - L'utilisateur doit pouvoir cliquer sur un bouton le menant à la page de contact
+ - L'utilisateur doit pouvoir cliquer sur un bouton le menant à la page de son profil
+ -(les différentes page viendront plus tard)
 
 ![accueil](https://raw.githubusercontent.com/rebald/DEV-WEB-III-G12/main/accueil%20web3.png)
 </details>
