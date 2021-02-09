@@ -2,7 +2,7 @@
 
 ## Besoin
 
-Besoin de partager des photos d'animaux autrement que sur des réseaux sociaux non spécialisé. 
+Besoin de partager des photos d'animaux autrement que sur des réseaux sociaux non spécialisé. Partager les endroits où les photos sont prises avec d'autres amateurs de photos animalières. 
 
 ## PROJET
 
@@ -14,7 +14,7 @@ Les photographes pourront ainsi partager leurs images mais aussi savoir ou a ét
 
 # Client
 
-Photographe amateur qui aimerait un site de partage d'image pour partager des images avec d'autre photographes amateurs mais aussi partager les endroits où ils prennent les photos
+Photographe amateur qui aimerait un site de partage d'image pour partager des images avec d'autre photographes amateurs mais aussi partager les endroits où ils prennent les photos.
 
 
 
