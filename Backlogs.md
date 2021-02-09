@@ -1,5 +1,10 @@
 # Utilisateur : 
 
+Admin 
+Client
+Utilisateur
+
+
 # USER STORIES :
 
 ### **_-US01: Inscription_**
