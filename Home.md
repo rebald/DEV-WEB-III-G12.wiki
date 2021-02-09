@@ -1,4 +1,4 @@
-Welcome to the DEV-WEB-III-G12 wiki!
+# Description
 
 Notre projet consiste en un site web où les photographes animaliers amateurs peuvent partager leurs meilleurs photos avec les autres passionnés animaliers.
 
