@@ -1,9 +1,9 @@
 # Utilisateur : 
 
 ### Admin :
-Ces personnes sont les concepteur du site web, ainsi que l'équipe de monitoring<br>  
+Ces personnes sont les concepteur du site web, ainsi que l'équipe de monitoring.<br>  
 ### Client : 
-Cette personne  est notre client, un fan de photo d'animaux<br>
+Cette personne  est notre client, un fan de photo d'animaux.<br>
 ### Contributeur :
 Ces personnes sont des utilisateurs qui sont inscrit sur notre site web et qui peuvent interagir avec celui-ci.<br>
 ### Visiteur :
