@@ -11,25 +11,122 @@ Ces personnes sont des utilisateurs qui ne sont pas inscrits sur notre site web,
 
 # USER STORIES :
 
-### **_-US01: Intégrer une image_**
+### **_-US01: Accueil_**
+En tant qu’utilisateur, je souhaite avoir accès à une page d’accueil afin de pouvoir comprendre le but du site et avoir un aperçu des fonctionnalités du site.
+
+<details>
+<summary> Détail </summary>
+
+Cette page contiendra une page d’accueil et permettra aux contributeurs, ainsi qu’aux visiteurs d’accéder différents modules du site.
+
+_Prérequis :_ <br>
+
+- Aucun prérequis, début du projet.
+ 
+_Critère d'acceptation :_ <br>
+
+ - La page doit être facile à déchiffrer au premier regard (pas trop de texte, bouton de différentes couleurs).
+ - Titre, logo, message de bienvenue, bouton de connexion/inscription et ajout d’une image, menu de navigation (accueil, profil, à propos).
+</details>
+---
+### **_-US02: Intégrer une image_**
+
+En tant que contributeur, je souhaite pouvoir poster une image sur le site web afin de pouvoir partager mon image avec d’autres utilisateurs.
+
+<details>
+<summary> Détail </summary>
+
+Cette page contiendra un formulaire permettant de télécharger une image sur le site, lui mettre une description, une localisation et des tags pour les animaux présents dans la photos.
+
+_Prérequis :_ <br>
+
+- base de donnée
+- page d’accueil
+- API
+ 
+_Critère d'acceptation :_ <br>
+
+ - 
+
+</details>
+---
+### **_-US03: Filtre_**
+
+En tant qu’utilisateur, je souhaite pouvoir sélectionner des images en fonction de critères spécifiques. 
+
+<details>
+<summary> Détail </summary>
+Cette fonctionnalité permettra aux utilisateurs de filtrer les images en fonction de différents critères.  
+
+_Prérequis :_ <br>
+
+- base de donnée
+- API
+- 
+ 
+_Critère d'acceptation :_ <br>
+
+</details>
+---
+### **_-US04: Inscription_**
+
+En tant que contributeur, je souhaite avoir accès à un formulaire afin de pouvoir créer mon compte et d’avoir accès aux différentes fonctionnalités du site web.
+
+<details>
+<summary> Détail </summary>
+
+Cette fonctionnalité sera accessible via un bouton Inscription, ce bouton nous redirigera vers une page d’inscription sur laquelle un formulaire d’inscription sera présent. 
+ 
+
+_Prérequis :_ <br>
+
+- base de donnée
+- API
+- 
+ 
+_Critère d'acceptation :_ <br>
+
+</details>
+---
+### **_-US05.1: Connexion_**
+
+En tant que contributeur je souhaite pouvoir me connecter à mon compte sur le site, afin d'avoir accès à toutes les fonctionnalités de celle-ci.
 
 <details>
 <summary> Détail </summary>
 
 _Prérequis :_ <br>
 
--
--
--
-
-_Critère d'acceptation :_ <br>
+- base de donnée 
+- API
+- 
+ 
+_Critère d'acceptation :_ <br>
 
 </details>
 ---
+### **_-US05.2: Déconnexion**
 
-### **_-US02: Inscription_**
+En tant que contributeur je souhaite pouvoir me déconnecter afin d’arrêter la connexion avec le site.
 
-En tant que contributeur, je souhaite avoir accès à un formulaire afin de pouvoir créer mon compte et d’avoir accès aux différentes fonctionnalités de l’application mobile.
+<details>
+<summary> Détail </summary>
+
+cette fonctionnalité sera représenté par un bouton de déconnexion qui effectuera la déconnexion. 
+
+_Prérequis :_ <br>
+
+- base de donnée
+- API
+- 
+ 
+_Critère d'acceptation :_ <br>
+
+</details>
+---
+### **_-US06 : Carte interactive (Géolocalisation)_**
+
+En tant qu’utilisateur je souhaite pouvoir chercher des photos en fonction de leurs localisations et accéder aux photos ayant été prises proche de chez moi afin d’être au courant des espèces présentes dans les environs.
 
 <details>
 <summary> Détail </summary>
@@ -37,29 +134,66 @@ En tant que contributeur, je souhaite avoir accès à un formulaire afin de pouv
 _Prérequis :_ <br>
 
 - base de donnée
-- 
+- API
 - 
  
-_Critère d'acceptation :_ <br>
+_Critère d'acceptation :_ <br>
 
 </details>
 ---
+### **_-US07 : Like _**
 
-### **_-US03: Connexion_**
-
-En tant qu’utilisateur, je souhaite pouvoir me connecter à mon compte sur le site, afin d'avoir accès à toutes les fonctionnalités de celle-ci.
+En tant que contributeur je souhaite pouvoir aimer les photos que j’apprécie, afin de récompenser son auteur.
 
 <details>
 <summary> Détail </summary>
 
 _Prérequis :_ <br>
 
--
--
--
-
-_Critère d'acceptation :_ <br>
-
+- base de donnée
+- API
+- 
+ 
+_Critère d'acceptation :_ <br>
 
 </details>
 ---
+### **_-US08 : commentaire_**
+
+En tant que contributeur, je souhaite pouvoir réagir à une image postés par une autre membre afin de lui montrer mon ressenti vis à vis de son travail.  
+
+<details>
+<summary> Détail </summary>
+
+_Prérequis :_ <br>
+
+- base de donnée
+- API
+- 
+ 
+_Critère d'acceptation :_ <br>
+
+</details>
+---
+
+
+
+
+US00??? : téléchargement image (aspect securité)
+ empêcher un client de télécharger des images ne lui appartenant pas. 
+
+US00??? : retirer une image (signalement de l’image, pour non-respect des règles morales et éthique).
+
+US00??? : Mon profil
+
+En tant qu'utilisateur je souhaite pouvoir voir/modifier mon profil afin de pouvoir éditer des informations à mon propos. 
+
+US00??? Mon profil (photo)
+En tant que contributeur je souhaite pouvoir voir une galerie des images que j’ai déjà postées afin de me remémorer les images que j’ai déjà partagé sur le site.
+
+
+US00??? : Nous contacter
+
+En tant qu’utilisateur je souhaite pouvoir communiquer avec le service d’admin afin de leur communiquer un problème que je rencontre.
+
+En tant qu’admin je souhaite pouvoir recevoir un retour des utilisateurs afin de pouvoir améliorer leur expérience. 
