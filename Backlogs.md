@@ -1,9 +1,13 @@
 # Utilisateur : 
 
-### Admin :<br> Cet utilisateur est lié aux concepteur du site web, ainsi qu'à l'équipe de monitoring  
-### Client :<br> Cet utilisateur est notre client, un fan de photo d'animaux 
+### Admin :<br> 
+Cet utilisateur est lié aux concepteur du site web, ainsi qu'à l'équipe de monitoring  
+### Client :<br> 
+Cet utilisateur est notre client, un fan de photo d'animaux 
 ### Contributeur :<br> 
+
 ### Visiteur :<br>
+
 
 # USER STORIES :
 
