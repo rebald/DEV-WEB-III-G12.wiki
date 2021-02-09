@@ -1,9 +1,9 @@
 # Utilisateur : 
 
-Admin 
-Client
-Utilisateur
-
+### Admin <br>
+### Client <br>
+### Contributeur <br>
+### Visiteur <br>
 
 # USER STORIES :
 
