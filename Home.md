@@ -12,6 +12,10 @@ Les utilisateurs pourront déposer leurs photos en choisissant un lieu d'intér�
 
 Les photographes pourront ainsi partager leurs images mais aussi savoir ou a été prise les photos de certains animaux pour pouvoir eux-mêmes aller prendre des photos de ces animaux. En allant sur notre site, ils verront les points d'intérêts proche d'eux pour peut-être découvrir de nouveaux spot pour faires des photos.
 
+Ils pourront aussi filtrer par type d'animaux pour ne voire que les animaux qui les intéressent sur la carte.
+
+Si cela est possible nous aimerions que lorsque l'utilisateur upload une image, l'animal soit automatiquement détecté et le ou les tags associés a celui-ci lui soit associés à l'image.
+
 # Client
 
 Photographe amateur qui aimerait un site de partage d'image pour partager des images avec d'autre photographes amateurs mais aussi partager les endroits où ils prennent les photos.
