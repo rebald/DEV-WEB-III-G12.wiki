@@ -81,7 +81,7 @@ _Prérequis :_ <br>
 
 - base de donnée
 - API
-- site web opérationnel
+- serveur backend opérationnel
  
 _Critère d'acceptation :_ <br>
 
