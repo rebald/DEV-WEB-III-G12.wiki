@@ -88,6 +88,7 @@ _Critère d'acceptation :_ <br>
  -L'utilisateur doit pouvoir choisir des mots-clés 
  -L'utilisateur doit pouvoir sélectionner un date particulière
  -L'utilisateur doit avoir un auto-complétions
+
 </details>
 
 ---
