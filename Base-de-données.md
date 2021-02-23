@@ -1,2 +1,2 @@
 # MySql
-On a choisi MySql car il 
+MySql est une base de données relationnel ce qui nous permet de mettre en relation nos client et leurs images, et les images aux commentaires. Également NodeJS propose des package intéressant qui facilite les liens entre le serveur et les bases de données MySql.
