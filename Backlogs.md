@@ -28,7 +28,7 @@ _Critère d'acceptation :_ <br>
  - La page doit être clair et compréhensible facilement.
  - L'utilisateur doit pouvoir voire le nom et le logo du site.
  - L'utilisateur doit pouvoir cliquer sur un bouton le menant à la page de connexion/inscription
- - L'utilisateur doit pouvoir cliquer sur un bouton le menant à la page à propo
+ - L'utilisateur doit pouvoir cliquer sur un bouton le menant à la page à propos
  - L'utilisateur doit pouvoir cliquer sur un bouton le menant à la page de contact
  - L'utilisateur doit pouvoir cliquer sur un bouton le menant à la page de son profil
  - (les différentes page viendront plus tard)
