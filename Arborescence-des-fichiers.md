@@ -1,6 +1,6 @@
 frontend
----script
----styles
----index.html
+ - script
+ - styles
+ - index.html
 backend
----
+
