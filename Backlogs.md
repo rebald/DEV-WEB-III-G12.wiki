@@ -86,6 +86,8 @@ _Prérequis :_ <br>
 _Critère d'acceptation :_ <br>
 
  -L'utilisateur doit pouvoir choisir des mots-clés 
+ -L'utilisateur doit pouvoir sélectionner un date particulière
+ -L'utilisateur doit avoir un auto-complétions
 </details>
 
 ---
@@ -104,9 +106,13 @@ _Prérequis :_ <br>
 
 - base de donnée
 - API
-- 
+- Serveur Backend opérationnelle
  
 _Critère d'acceptation :_ <br>
+
+ -Formulaire opérationnelle
+ -L'utilisateur doit pouvoir remplir le formulaire et le soumettre
+ -Le serveur doit recevoir le formulaire d'inscription soumis
 
 </details>
 
@@ -123,9 +129,13 @@ _Prérequis :_ <br>
 
 - base de donnée 
 - API
-- 
+- Inscription de l'utilisateur dans la DB
+- Serveur backend opérationnelle
  
 _Critère d'acceptation :_ <br>
+
+ -Le contributeur  peut accéder a son compte quand il appuie sur le bouton
+ -Le contributeur arrive bien sur son profil 
 
 </details>
 
@@ -144,9 +154,13 @@ _Prérequis :_ <br>
 
 - base de donnée
 - API
-- 
+- Serveur backend opérationnelle
+- Utilisateur inscrit dans la DB
  
 _Critère d'acceptation :_ <br>
+
+ -L'utilisateur coupe l'accès à sa compte en appuyant sur le bouton
+ -L'utilisateur est renvoyé sur la page d'accueil
 
 </details>
 
@@ -163,9 +177,12 @@ _Prérequis :_ <br>
 
 - base de donnée
 - API
-- 
+- Serveur backend opérationnelle
  
 _Critère d'acceptation :_ <br>
+ 
+ -La carte apparait bien sur la page d'accueil
+ -L'utilisateur peut interagir avec la carte
 
 </details>
 
