@@ -3,4 +3,4 @@ Pour le back-end, nous avons choisi NodeJS car cette environnement possède une 
 
 NodeJs est un système single thread non bloquant ce qui veut dire qu'il va traiter les requêtes qu'il reçoit une à la fois mais vu qu'il n'est pas bloquant il n'attend pas qu'une requête soit finie pour commencer à traiter la suivante.
 
-Pour finir, le nombre conséquent de package nous permet d'offrir beaucoup de possibilité dans les choix à implémenter.
+Pour finir, le nombre conséquent de package nous permet d'avoir accès a de nombreuses fonctionnalité facilement pour réaliser notre applications.
