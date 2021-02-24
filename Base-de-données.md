@@ -3,4 +3,4 @@ Tout d’abord, MySQL est un système de gestion de base de données relationnel
 
 De plus, Node.js possède des packages qui permettent d'utiliser facilement MySQL avec une API. 
 
-Nous aurions pu utiliser d'autre base de données comme LiteSQL qui est plus légère a utiliser et que se soit en terme de ressource ou de management et qui est directement intégré à l'application et non à un serveur (pas de relation client-serveur) mais nous estimons que cela ne serait pas suffisant car nous devons stocker des images qui sont plus volumineuse que des données "normale" et cela pourraient ralentir notre application.
+Nous aurions pu utiliser d'autre base de données comme LiteSQL qui est plus légère a utiliser que  e soit en terme de ressource ou de management et qui est directement intégré à l'application et non à un serveur (pas de relation client-serveur) mais nous estimons que cela ne serait pas suffisant car nous devons stocker des images qui sont plus volumineuse que des données "normale" et nous estimons aussi que cela pourraient ralentir notre application.
