@@ -5,6 +5,8 @@ Par ailleurs, Angular utilise du typescript qui est un gros "plus" à javascript
 
 Le support d'outils que nous offre TypeScript avec l'autocomplétions, la vérification de type et la documentation source est aussi très utile.
 
+Nous avons choisis de travailler avec Angular mais nous aurions pu travailler avec d'autre technologie comme React ou Vue qui utilise aussi du JS mais nous avions envie de faire de l'Angular pour ce projet.
+
 # Bootstrap
 Nous avons choisi Bootstrap pour le responsive du site car il propose une solution facile d'utilisation. De plus, il est accompagné de nombreux styles étant donné que le css n'est pas notre fort. Bootstrap est aussi un framework avec une très grande notoriété, il a donc beaucoup de documentation.
 
