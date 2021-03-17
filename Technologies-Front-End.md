@@ -3,7 +3,9 @@ Nous avons choisi AngularCLI comme choix front-end de la partie web car il fourn
 
 Par ailleurs, Angular utilise du typescript qui est un gros "plus" à javascript. En plus de possède toutes les fonctionnalités du javascript (on se retrouve déjà dans un environnement connu), il s'agit également d'un langage de programmation orienté objet, elle fonctionne aussi bien côté client que côté serveur.
 
-Le support d'outils que nous offre TypeScript avec l'autocomplétion, la vérification de type et la documentation source est aussi très utile.
+Le support d'outils que nous offre TypeScript avec l'autocomplétions, la vérification de type et la documentation source est aussi très utile.
 
 # Bootstrap
 Nous avons choisi Bootstrap pour le responsive du site car il propose une solution facile d'utilisation. De plus, il est accompagné de nombreux styles étant donné que le css n'est pas notre fort. Bootstrap est aussi un framework avec une très grande notoriété, il a donc beaucoup de documentation.
+
+Il existe d'autre outil comme Bulma qui permet aussi de faciliter le faite de faire du design pour notre site mais nous avons décidé d'utiliser Bootstrap qui est le plus populaire et qui était aussi mis en avant durant nos cours.
