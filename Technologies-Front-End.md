@@ -34,7 +34,11 @@ Nous avons choisis de travailler avec Angular mais nous aurions pu travailler av
 *Les avantages du TypeScript : vérification statique et opérationnelle de la saisie, fonctions de saisie très performantes
 
 <td>
-
+* Lourdeur du langage, complexité de la syntaxe
+* Spécificités du TypeScript, qui a une courbe d’apprentissage difficile
+* L’impossibilité de changer de framework en cours de route : une application doit être développée en Angular du début à la fin
+* Problèmes de migration d’une version à une autre. Les montées en version sont particulièrement difficiles (bien que Angular 4, 5 et 6 soient désormais 
+  rétro-compatibles)
 </td>
 
 </tr>
