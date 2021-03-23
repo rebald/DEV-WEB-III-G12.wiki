@@ -22,23 +22,23 @@ Nous avons choisis de travailler avec Angular mais nous aurions pu travailler av
 <tr>
 <td>A. Angular</td>
 <td> 
-*Un framework complet avec une architecture élégante
-*Une documentation très étoffée qui permet aux développeurs de trouver toutes les informations nécessaires rapidement
-*Une grande communauté, qui permet toujours de pouvoir poser des questions en cas de blocage
-*Des améliorations constantes et régulières (compilation inférieure à 3 secondes pour Angular 5)
-*L’association bidirectionnelle de données, qui répercute les effets de chaque modification mineure des données, supprime le besoin de synchronisation 
- supplémentaire des données de la vue et du modèle, et minimise les risques d’erreurs
-*Modèle MVVM (Model – View- View Model), qui permet aux développeurs de travailler séparément sur la même section d’application en utilisant le même 
- ensemble de données
-*Un moteur de DI (injection de dépendances)
-*Les avantages du TypeScript : vérification statique et opérationnelle de la saisie, fonctions de saisie très performantes
+ - Un framework complet avec une architecture élégante
+ - Une documentation très étoffée qui permet aux développeurs de trouver toutes les informations nécessaires rapidement
+ - Une grande communauté, qui permet toujours de pouvoir poser des questions en cas de blocage
+ - Des améliorations constantes et régulières (compilation inférieure à 3 secondes pour Angular 5)
+ - L’association bidirectionnelle de données, qui répercute les effets de chaque modification mineure des données, supprime le besoin de synchronisation 
+   supplémentaire des données de la vue et du modèle, et minimise les risques d’erreurs
+ - Modèle MVVM (Model – View- View Model), qui permet aux développeurs de travailler séparément sur la même section d’application en utilisant le même 
+   ensemble de données
+ - Un moteur de DI (injection de dépendances)
+ - Les avantages du TypeScript : vérification statique et opérationnelle de la saisie, fonctions de saisie très performantes
 
 <td>
-* Lourdeur du langage, complexité de la syntaxe
-* Spécificités du TypeScript, qui a une courbe d’apprentissage difficile
-* L’impossibilité de changer de framework en cours de route : une application doit être développée en Angular du début à la fin
-* Problèmes de migration d’une version à une autre. Les montées en version sont particulièrement difficiles (bien que Angular 4, 5 et 6 soient désormais 
-  rétro-compatibles)
+ - Lourdeur du langage, complexité de la syntaxe
+ - Spécificités du TypeScript, qui a une courbe d’apprentissage difficile
+ - L’impossibilité de changer de framework en cours de route : une application doit être développée en Angular du début à la fin
+ - Problèmes de migration d’une version à une autre. Les montées en version sont particulièrement difficiles (bien que Angular 4, 5 et 6 soient désormais 
+   rétro-compatibles)
 </td>
 
 </tr>
@@ -46,7 +46,14 @@ Nous avons choisis de travailler avec Angular mais nous aurions pu travailler av
 <td>B. React</td>
 
 <td>
- 
+ - Beaucoup plus facile à apprendre qu’Angular. React exige de bien revoir ses bases en HTML et ne réclame pas de syntaxe complexe comme l’apprentissage 
+   du TypeScript
+ - Malgré cela, React est centré sur JavaScript en encapsulant le HTML dans JS. Angular est plus centré sur HTML, qui est moins robuste
+ - Flexibilité et responsiveness (intégration très rapide pour mobile via React Native)
+ - Une véritable boîte à outils offrant un très large choix aux développeurs
+   100% Open Source, beaucoup d’améliorations et de contributions régulières de la communauté des développeurs
+ - Réduction du nombre d’opérations sur le DOM (Document Object Model), optimisation et accélération du processus de mises à jour (très utile pour les 
+   grosses bases de données)
 </td>
 
 <td> 
