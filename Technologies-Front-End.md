@@ -57,7 +57,9 @@ Nous avons choisis de travailler avec Angular mais nous aurions pu travailler av
 </td>
 
 <td> 
-
+ - Très peu de documentation officielle
+ - Pas de moteur pour injection de dépendances
+ - Malgré la légèreté de la syntaxe, React requiert une connaissance approfondie pour intégrer l’interface utilisateur au framework MVC.
 </td>
 
 </tr>
