@@ -11,7 +11,7 @@ Nous l'avons préféré à d'autre technologie comme PHP ou python, premièremen
 
 Nous connaissons les avantages du PHP par exemple la prise en charge du PHP par tous les services d'hébergement internet, ou même sa prise en charge de frameworks et de CMS (wordpress,  drupal, framework symphony) plus importante que NodeJs. Cependant PHP ne favorisent pas les intéractions entre les utilisateurs et le serveur, NodeJs peut remplir cette fonction. 
 
-Au niveau de python, nous avons vu que flask est django existe, les performances et la sécurité de python sont meilleures en générales que celles de NodeJs, mais Django est plus complexe et offre moins de liberté au développeur.
+Au niveau de python, nous avons vu que flask et django existe, les performances et la sécurité de python sont meilleures en générales que celles de NodeJs, mais Django est plus complexe et offre moins de liberté au développeur.
 
 
 
