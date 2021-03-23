@@ -20,45 +20,42 @@ Nous avons choisis de travailler avec Angular mais nous aurions pu travailler av
 
 <tbody>
 <tr>
-<td>A. Apache2</td>
+<td>A. Angular</td>
 <td> 
-* L'un des plus ancien encore largement utilisé aujourd'hui.
-* Documentation très importante. 
-* Gratuit et libre. 
-* Fonctionne très bien sous Unix.
-* Prends en charge de nombreux modules.
-* possibilités de configurations exceptionnelle grâce à une hiérarchie de fichiers pouvant être gérée indépendamment. 
+*Un framework complet avec une architecture élégante
+*Une documentation très étoffée qui permet aux développeurs de trouver toutes les informations nécessaires rapidement
+*Une grande communauté, qui permet toujours de pouvoir poser des questions en cas de blocage
+*Des améliorations constantes et régulières (compilation inférieure à 3 secondes pour Angular 5)
+*L’association bidirectionnelle de données, qui répercute les effets de chaque modification mineure des données, supprime le besoin de synchronisation 
+ supplémentaire des données de la vue et du modèle, et minimise les risques d’erreurs
+*Modèle MVVM (Model – View- View Model), qui permet aux développeurs de travailler séparément sur la même section d’application en utilisant le même 
+ ensemble de données
+*Un moteur de DI (injection de dépendances)
+*Les avantages du TypeScript : vérification statique et opérationnelle de la saisie, fonctions de saisie très performantes
 
 <td>
-* Sa prise en charge de nombreux module augmente grandement les risques de failles de sécurité ou les bugs.
+
 </td>
 
 </tr>
 <tr>
-<td>B. IIS</td>
+<td>B. React</td>
 
 <td>
-* Permet d'héberger des sites web dynamiques développés en ASP/ASP.NET .
-*Serveur très flexible et facile à manager  
+ 
 </td>
 
 <td> 
-* Logiciel propriétaire de Windows 
-* Fonctionne principalement sous Windows 
-* programation en C ++
+
 </td>
 
 </tr>
 <tr>
-<td>C. NGINX</td>
+<td>C. Vue</td>
 <td>
-* Gratuit et libre.
-* Fonctionne très bien sous Unix.
-* Documentation riche.
-* Fonctionne ne asynchrone. 
-* Très modulaire : un noyau minimal et de nombreux modules, venant compléter les fonctions de base.
+
 </td>
-<td>* Ne supporte pas les bibliothèques dynamiques partagées. </td>
+<td> </td>
 
 
 </tbody>
