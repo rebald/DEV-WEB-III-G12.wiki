@@ -5,4 +5,16 @@ NodeJs est un système single thread non bloquant ce qui veut dire qu'il va trai
 
 Pour finir, le nombre conséquent de package nous permet d'avoir accès a de nombreuses fonctionnalité facilement pour réaliser notre application.
 
-Nous l'avons préféré à d'autre technologie comme PHP ou python car nous voulions travailler uniquement en Javascript et nous avons choisi Node JS principalement car il y a une grosse communauté derrière ce langage et donc beaucoup de documentation.
+## Autre technologies ? 
+
+Nous l'avons préféré à d'autre technologie comme PHP ou python, premièrement car nous voulions travailler dans un seul language, pour éviter au membre de groupe de devoir faire plusieurs formation.
+
+Nous connaissons les avantages du PhP par exemple la prise en charge du PhP par tous les services d'hébergement internet, ou même sa prise en charge de frameworks et de CMS (wordpress,  drupal, framework symphony) plus importante que NodeJs. Cependant PhP ne favorisent pas les intéractions entre les utilisateurs et le serveur, NodeJs peut remplir cette fonction. 
+
+Au niveau de python, nous avons vu que flask est django existe, les performances et la sécurité de python sont meilleures en générales que celles de NodeJs, mais Django est plus complexe et offre moins de liberté au développeur.
+
+
+
+
+
+
