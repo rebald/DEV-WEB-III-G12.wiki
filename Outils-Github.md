@@ -1,1 +1,1 @@
-Description des différents outils utilisés sur Github.
+Pour les outils GitHub nous utilisons les lignes de commandes mais nous utilisons aussi des outils avec une interface graphique comme Github Desktop et gitkraken qui permettent de gérer les différentes branches, les commits de notre projets avec une interface graphique qui est moins austère que les lignes de commandes. Ces applications sont très pratique pour passer d'une branche à une autre. Elle nous notifie aussi des derniers commits réaliser par les autres membres.
