@@ -5,7 +5,7 @@ NodeJs est un système single thread non bloquant ce qui veut dire qu'il va trai
 
 Pour finir, le nombre conséquent de package nous permet d'avoir accès a de nombreuses fonctionnalité facilement pour réaliser notre application.
 
-## Autre technologies ? 
+## Autres technologies ? 
 
 Nous l'avons préféré à d'autre technologie comme PHP ou python, premièrement car nous voulions travailler dans un seul language, pour éviter au membre de groupe de devoir faire plusieurs formation.
 
