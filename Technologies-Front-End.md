@@ -22,16 +22,16 @@ Nous avons choisis de travailler avec Angular mais nous aurions pu travailler av
 <tr>
 <td>A. Angular</td>
 <td> 
- - Un framework complet avec une architecture élégante
- - Une documentation très étoffée qui permet aux développeurs de trouver toutes les informations nécessaires rapidement
- - Une grande communauté, qui permet toujours de pouvoir poser des questions en cas de blocage
- - Des améliorations constantes et régulières (compilation inférieure à 3 secondes pour Angular 5)
- - L’association bidirectionnelle de données, qui répercute les effets de chaque modification mineure des données, supprime le besoin de synchronisation 
-   supplémentaire des données de la vue et du modèle, et minimise les risques d’erreurs
- - Modèle MVVM (Model – View- View Model), qui permet aux développeurs de travailler séparément sur la même section d’application en utilisant le même 
-   ensemble de données
- - Un moteur de DI (injection de dépendances)
- - Les avantages du TypeScript : vérification statique et opérationnelle de la saisie, fonctions de saisie très performantes
+*  - Un framework complet avec une architecture élégante
+*  - Une documentation très étoffée qui permet aux développeurs de trouver toutes les informations nécessaires rapidement
+*  - Une grande communauté, qui permet toujours de pouvoir poser des questions en cas de blocage
+*  - Des améliorations constantes et régulières (compilation inférieure à 3 secondes pour Angular 5)
+*  - L’association bidirectionnelle de données, qui répercute les effets de chaque modification mineure des données, supprime le besoin de synchronisation 
+*    supplémentaire des données de la vue et du modèle, et minimise les risques d’erreurs
+*  - Modèle MVVM (Model – View- View Model), qui permet aux développeurs de travailler séparément sur la même section d’application en utilisant le même 
+*    ensemble de données
+*  - Un moteur de DI (injection de dépendances)
+*  - Les avantages du TypeScript : vérification statique et opérationnelle de la saisie, fonctions de saisie très performantes
 
 <td>
  - Lourdeur du langage, complexité de la syntaxe
