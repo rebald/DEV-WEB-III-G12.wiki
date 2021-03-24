@@ -47,6 +47,7 @@ Leurs url respective seront: 127.0.0.1:3000/like?idImg=[id] et 127.0.0.1:3000/co
 Cette api nous permettra de récupérer toutes les noms de catégories disponible dans la base de donnée, cela nous permettra de pouvoir construire le filtre pour trier les images en fonction de leur catégorie. 
 
 L'url ressemblerait à 127.0.0.1:3000/categorie
+
 -------------------------------------
 
 ## API POST
