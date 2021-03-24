@@ -38,7 +38,7 @@ _Critère d'acceptation :_ <br>
 </details>
 
 ---
-### US03 : Les filtres
+# US03 : Les filtres
 ## Critères d’acceptations
 1.	Les filtres doivent être accessible par tous les utilisateurs à partir de la page image du site sous forme de formulaire. 
 2.	Les filtres doivent comprendre une sélection de la date, de mots-clés/tags et une auto-complétions. 
