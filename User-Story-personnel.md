@@ -7,11 +7,10 @@ En tant que contributeur, je souhaite avoir accès à un formulaire afin de pouv
 Cette fonctionnalité sera accessible via un bouton Inscription, ce bouton nous redirigera vers une page d’inscription sur laquelle un formulaire d’inscription sera présent. dans ce formulaire d'inscription, l'utilisateur devra rentrer des information personnelle comme son nom/prénom et devra fournir son adresse mail ainsi qu'un mot de passe (il se peut que plus d'information soit demandé, l'update sera fais prochainement ^^).
 lorsque l'utilisateur rentre ses informations, le mail doit être vérifier pour voir s'il est écrit dans un format correcte, le mot de passe doit être écrit deux fois pour faire une double vérification, et l'adresse mail ne doit pas déjà se trouver dans la base de donnée 
 
+cette fonctionnalité ira de pair avec l'api  qui permettra de stocker les informations contenu dans le formulaire dans la base de donnée 
+
 <details>
 <summary> Détail </summary>
-
-
- 
 
 _Prérequis :_ <br>
 
@@ -24,7 +23,10 @@ _Critère d'acceptation :_ <br>
  - Formulaire opérationnelle
  - L'utilisateur doit pouvoir remplir le formulaire et le soumettre
  - Le serveur doit recevoir le formulaire d'inscription soumis
-
+ - double vérification au niveau du mot de passe
+ - vérification que le mail existe déjà dans la base de donnée, si il existe déjà affichage d'un message d'erreur spécifiant que le mail est déjà 
+   utilisé 
+ - 
 maquettes:
 
 ![inscription](https://trello-attachments.s3.amazonaws.com/60350f91c7039512d60400de/800x600/3cb98b2853f9f7b79c1064058cf8992a/inscription_.png)
