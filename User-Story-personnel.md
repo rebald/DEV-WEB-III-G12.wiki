@@ -38,3 +38,25 @@ _Critère d'acceptation :_ <br>
 </details>
 
 ---
+### US03 : Les filtres
+## Critères d’acceptations
+1.	Les filtres doivent être accessible par tous les utilisateurs à partir de la page image du site sous forme de formulaire. 
+2.	Les filtres doivent comprendre une sélection de la date, de mots-clés/tags et une auto-complétions. 
+3.	Un bouton doit permettre d’appliquer les filtres voulu.
+4.	Une fois les filtres appliqués les images qui passent les filtres sont affiché sous la section du formulaire l’une à la suite de l’autre.
+5.	Si aucune image ne correspond aux filtres indiqués un message visible (rouge) prévient l’utilisateur.
+## Explication
+Cette User Story permettra aux utilisateurs de pouvoir trouver plus facilement les images qui les intéressent. 
+## Prérequis
+1.	US01 : Accueil
+2.	API
+3.	Base de données
+4.	Serveur Backend
+## Maquettes
+
+## API utilisés
+-	API categories pour l’auto-complétions des tags.
+-	API images pour aller chercher les images et les afficher.
+-	API likes, coms et user pour afficher les infos avec les images.
+## Erreurs 
+-	Si le tag indiqué n’existe pas un message d’erreur prévient l’utilisateur
