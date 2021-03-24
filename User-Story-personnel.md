@@ -100,3 +100,31 @@ Cette User Story permettra aux utilisateurs de pouvoir trouver plus facilement l
 -	API likes, coms et user pour afficher les infos avec les images.
 ## Erreurs 
 -	Si le tag indiqué n’existe pas un message d’erreur prévient l’utilisateur
+
+
+# US02 : Intégrer une image 
+
+## Description
+
+En tant que contributeur, je souhaite pouvoir poster une image sur le site web afin de pouvoir partager mon image avec d’autres utilisateurs.
+
+description: 
+
+Cette page contiendra un formulaire permettant de télécharger une image sur le site grâce à un input file, lui mettre une description avec un input texte, une date avec un input date, une localisation avec deux inputs textes et des tags pour les animaux présents dans la photos.
+
+Nous utiliserons get image pour pouvoir ajouter la photo de l'utilisateur. Celle-ci sera lié dans la db à son profil. 
+
+## Prérequis
+
+* Base de donnée opérationnelle.
+* Page d’accueil (US01).
+* API permettant de récupérer les images postés et de les ajoutés à la db. 
+
+## Critères d'acceptation 
+
+* Le contributeur doit pouvoir déposer sur le site une image.
+* Le contributeur doit pouvoir mettre une description à l'image.
+* Le contributeur doit pouvoir mettre une date à l'image.
+* Le contributeur doit pouvoir mettre des tags à l'image.
+* Le contributeur doit pouvoir mettre une localisation (latitude, longitude) à l'image.
+* La base de donnée doit enregistrer les images postés par l'utilisateur.
