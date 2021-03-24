@@ -10,6 +10,10 @@ La carte doit aussi à terme se trouver sur la page pour uploader des photos pou
 
 Pour la carte nous comptons utiliser la google map API qui permet d'intégrer une carte de google dans une application. Pour pouvoir interagir avec cette carte nous utiliserons la librairie Leaflet qui permet d'interagir avec la carte comme y mettre des repères par exemple.
 
+Nous utiliserons le Get longitude by id_image et Get latitude by id_image pour afficher les repéres sur la carte lorsqu'un utilisateur appuie sur un repère un Get image by id_image est utilisé pour récupérer et afficher l'image.
+
+L'enregistrement des coordonnées de l'image se feront pendant le post image.
+
 
 <details>
 <summary> Détail </summary>
