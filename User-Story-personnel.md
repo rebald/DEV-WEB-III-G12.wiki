@@ -102,7 +102,7 @@ Cette User Story permettra aux utilisateurs de pouvoir trouver plus facilement l
 -	Si le tag indiqué n’existe pas un message d’erreur prévient l’utilisateur
 
 
-# US02 : Intégrer une image 
+# US02 : Intégrer une image ( Parfondry Mickael)
 
 ## Description
 
