@@ -112,7 +112,7 @@ description:
 
 Cette page contiendra un formulaire permettant de télécharger une image sur le site grâce à un input file, lui mettre une description avec un input texte, une date avec un input date, une localisation avec deux inputs textes et des tags pour les animaux présents dans la photos.
 
-Nous utiliserons get image pour pouvoir ajouter la photo de l'utilisateur. Celle-ci sera lié dans la db à son profil. 
+Nous utiliserons post image pour pouvoir ajouter la photo de l'utilisateur. Celle-ci sera lié dans la db à son profil. 
 
 ## Prérequis
 
