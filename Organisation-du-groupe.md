@@ -14,7 +14,7 @@ Nous travaillons seul, mais tous sur des choses différentes, ce qui peut aider 
 
 ## Après Réunion:
 
-(Ceci sera modifier après notre réunion)
+(Ceci sera modifié après notre réunion)
 
 ---------------
 # Comment ça se passe ? 
