@@ -78,30 +78,39 @@ _Critère d'acceptation :_ <br>
 </details>
 
 ---
-# US03 : Les filtres
-## Critères d’acceptations
-1.	Les filtres doivent être accessible par tous les utilisateurs à partir de la page image du site sous forme de formulaire. 
-2.	Les filtres doivent comprendre une sélection de la date, de mots-clés/tags et une auto-complétions. 
-3.	Un bouton doit permettre d’appliquer les filtres voulu.
-4.	Une fois les filtres appliqués les images qui passent les filtres sont affiché sous la section du formulaire l’une à la suite de l’autre.
-5.	Si aucune image ne correspond aux filtres indiqués un message visible (rouge) prévient l’utilisateur.
-## Explication
-Cette User Story permettra aux utilisateurs de pouvoir trouver plus facilement les images qui les intéressent. 
-## Prérequis
-1.	US01 : Accueil
-2.	API
-3.	Base de données
-4.	Serveur Backend
-## Maquettes
+### **_-US03: Filtres User Story Séverin_** 
 
-## API utilisés
--	API categories pour l’auto-complétions des tags.
--	API images pour aller chercher les images et les afficher.
--	API likes, coms et user pour afficher les infos avec les images.
-## Erreurs 
--	Si le tag indiqué n’existe pas un message d’erreur prévient l’utilisateur
+En tant que contributeur, je souhaite avoir accès à une sélection de filtres afin de pouvoir accéder aux images qui m'interessent sur le site.
+
+#### Description:
+
+Cette fonctionnalité sera accessible via la barre de navigation en cliquant sur "Filtres". On sera rediriger vers une page contenant un une section ayant les différents filtres puis, en dessous, les images correspondantes au filtre indiquer. La section des filtres contiendra un bouton ayant 2 états (Plus récents/Plus vieux), une selection (depuis toujours/an dernier/mois dernier), trois listes défilantes contenant les tags et "aucun" permettant à l'utilisateur de chercher des images ayants soit tous les tags sélectionné soit des images contenants au moins un des tags mentionnés(-> bouton ET/OU), un input de texte pour le nom de la personne qui a pris la photo et enfin un bouton pour appliquer les filtres.
+Les filtres qui sont appliqués de base sont Plus récents / depuis toujours / aucun tags / OU / aucun.
+
+Cette fonctionnalité ira de pair avec l'api [image](https://github.com/rebald/DEV-WEB-III-G12/wiki/API#get-images) qui permettra d'accéder aux images de la base de donnée.
+
+<details>
+<summary> Détail </summary>
+
+_Prérequis :_ <br>
+
+- base de donnée
+- API
+- Serveur Backend opérationnelle
+ 
+_Critère d'acceptation :_ <br>
+
+ - Les filtres doivent être accessible par tous les utilisateurs à partir de la page image du site sous forme de formulaire.
+ - Tous les filtres sont présents et fonctionnes.
+ - Un bouton doit permettre d’appliquer les filtres voulu.
+ - Une fois les filtres appliqués les images qui passent les filtres sont affiché sous la section du formulaire l’une à la suite de l’autre.
+ - Si aucune image ne correspond aux filtres indiqués un message visible (rouge) prévient l’utilisateur. 
+ 
+
+maquettes:
 
 
+</details>
 # US02 : Intégrer une image ( Parfondry Mickael)
 
 ## Description
