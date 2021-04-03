@@ -36,7 +36,7 @@ maquettes:
 </details>
 
 
-
+---
 
 ### **_-US06 : Carte interactive (Géolocalisation) User Story Renaud_**
 
@@ -78,9 +78,10 @@ _Critère d'acceptation :_ <br>
 </details>
 
 ---
+
 ### **_-US03: Filtres User Story Séverin_** 
 
-En tant que contributeur, je souhaite avoir accès à une sélection de filtres afin de pouvoir accéder aux images qui m'interessent sur le site.
+En tant qu’utilisateur , je souhaite avoir accès à une sélection de filtres afin de pouvoir accéder aux images qui m'interessent sur le site.
 
 #### Description:
 
@@ -111,6 +112,9 @@ maquettes:
 
 
 </details>
+
+---
+
 # US02 : Intégrer une image ( Parfondry Mickael)
 
 ## Description
